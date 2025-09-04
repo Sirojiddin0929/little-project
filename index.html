@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <title>Login & Signup Forms</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Login & Signup (Vanilla JS)</h1>
+
+  <div class="container" id="app">
+    
+    <section class="form-card" aria-labelledby="signupTitle">
+      <header>
+        <h2 id="signupTitle">Ro'yxatdan o'tish</h2>
+        <p class="muted">Yangi akkaunt yarating</p>
+      </header>
+
+      <div class="alerts" id="signupAlerts" aria-live="polite"></div>
+
+      <form id="signupForm" novalidate>
+        <div class="row">
+          <div class="form-group">
+            <label for="firstName">Ism</label>
+            <input type="text" id="firstName" name="firstName" required placeholder="Ahmad" />
+            <div class="error-message" id="firstNameError"></div>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Familiya</label>
+            <input type="text" id="lastName" name="lastName" required placeholder="Aliyev" />
+            <div class="error-message" id="lastNameError"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="signupEmail">Email</label>
+          <input type="email" id="signupEmail" name="email" required placeholder="ism@example.com" />
+          <div class="error-message" id="signupEmailError"></div>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="signupPassword">Parol</label>
+            <input type="password" id="signupPassword" name="password" required placeholder="Kamida 6 ta belgi" />
+            <div class="error-message" id="signupPasswordError"></div>
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Parol (tasdiq)</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Parolni takrorlang" />
+            <div class="error-message" id="confirmPasswordError"></div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn" id="signupBtn">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-text">Ro'yxatdan o'tish</span>
+        </button>
+      </form>
+
+      <div class="helper">
+        <small class="muted">Akkauntingiz bormi?</small>
+        <button class="link" id="goLogin">Login oynasiga o'tish</button>
+      </div>
+    </section>
+
+   
+    <section class="form-card" aria-labelledby="loginTitle">
+      <header>
+        <h2 id="loginTitle">Kirish</h2>
+        <p class="muted">Mavjud akkaunt bilan kiring</p>
+      </header>
+
+      <div class="alerts" id="loginAlerts" aria-live="polite"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" name="email" required placeholder="ism@example.com" />
+          <div class="error-message" id="loginEmailError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Parol</label>
+          <input type="password" id="loginPassword" name="password" required placeholder="Parolingiz" />
+          <div class="error-message" id="loginPasswordError"></div>
+        </div>
+
+        <button type="submit" class="btn" id="loginBtn">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-text">Kirish</span>
+        </button>
+      </form>
+
+      <div class="helper">
+        <small class="muted">Hali akkaunt yo'qmi?</small>
+        <button class="link" id="goSignup">Signup oynasiga o'tish</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>Demo maqsadida: ma'lumotlar faqat xotirada (users array) saqlanadi.</footer>
+
+  
+   <script src="newform.js"></script>
+</body>
+</html>
